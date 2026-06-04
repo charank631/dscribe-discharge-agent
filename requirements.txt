@@ -1,0 +1,10 @@
+langchain
+langchain-groq
+langchain-openai
+langchain-google-genai
+PyMuPDF
+python-dotenv
+pydantic
+rich
+pytest
+Pillow

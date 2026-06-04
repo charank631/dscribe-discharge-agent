@@ -1,0 +1,22 @@
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# API keys & Configuration
+.env
+
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Execution Output files
+output/
+data/extracted/
+
+# IDE files
+.vscode/
+.idea/
